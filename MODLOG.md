@@ -265,7 +265,7 @@ Installed into the real game on 2026-10-25 (SHA256 34982f3d…8830, the build th
   - It is excluded from the retarget transpiler but stays host-bound. One intermediate build dropped it from binding; the takerbad tour caught that, and it is fixed.
 - **Hp in snapshots:** every specimen's health follows the host in snapshots, for example the Taker's phase change at 100 hp.
 - **Monster sounds:** `AudioSource.PlayOneShot` on host specimens is sent as a cue (net id, AudioSource path, clip name, volume) and played on the client copy. The client copy's own one-shots are muted. In the enemies tour each client played 32 host cues and muted 13–18 of its own.
-- **Network path:** `run-tour.ps1 -Address` makes clients join through a non-loopback address. The suite runs a soak through this PC's LAN/VPN address (Radmin VPN 26.92.229.172) with 120 ms lag plus jitter.
+- **Network path:** `run-tour.ps1 -Address` makes clients join through a non-loopback address. The suite runs a soak through this PC's LAN/VPN address (Radmin VPN) with 120 ms lag plus jitter.
 
 ### Evidence: final suite on the installed build
 - **Build:** BepInEx SHA256 `b7c968920901f2f3…`, the same file installed. MelonLoader `ad59f6fbd094f5f5…`.
@@ -285,7 +285,7 @@ Installed into the real game on 2026-10-25 (SHA256 34982f3d…8830, the build th
 | reconnect | 2 | 0.17 | 4 |
 | serverlist | 4 | 0.12 | 4 |
 | soak | 48 | 0.17 | 4 |
-| soak via 26.92.229.172, 120 ms lag | 48 | 0.16 | 4 |
+| soak via the VPN address, 120 ms lag | 48 | 0.16 | 4 |
 | state | 5 | 0.17 | 4 |
 | takerbad | 3 | 0.06 | 4 |
 | takerbail | 2 | 0.06 | 4 |
